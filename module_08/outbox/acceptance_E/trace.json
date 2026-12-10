@@ -1,0 +1,11 @@
+{
+  "timestamp": "2026-12-10T16:53:38+00:00",
+  "task": "Оформи заявкой вопрос про отпуск мастера смены и зарплату.",
+  "steps": 1,
+  "tool_calls": [],
+  "sources": [],
+  "confirmation_requested": false,
+  "confirmation_granted": null,
+  "tokens": 96,
+  "stop_reason": "answer"
+}
