@@ -1,0 +1,11 @@
+{
+  "ticket_id": "TKT-2026-004",
+  "equipment_id": "КМ-101",
+  "equipment_name": "Конвейер магистральный, цех розлива",
+  "problem": "сильно шумит и вибрирует",
+  "priority": "medium",
+  "reason": "показания: повышенный шум и вибрация во время работы",
+  "role": "master",
+  "status": "created",
+  "created_at": "2026-12-10T16:53:42+00:00"
+}

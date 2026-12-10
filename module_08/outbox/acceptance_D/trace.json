@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-12-10T16:53:37+00:00",
+  "task": "Разберись по PUMP-99 и оформи заявку.",
+  "steps": 2,
+  "tool_calls": [
+    {
+      "step": 1,
+      "tool": "get_equipment_status",
+      "args": {
+        "equipment_id": "PUMP-99"
+      },
+      "result_preview": "{\"ok\": false, \"error\": \"Оборудование с кодом «PUMP-99» не найдено в реестре.\"}"
+    }
+  ],
+  "sources": [],
+  "confirmation_requested": false,
+  "confirmation_granted": null,
+  "tokens": 264,
+  "stop_reason": "answer"
+}

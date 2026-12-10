@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+qdrant_chunks/
+data/tickets.jsonl
+data/audit_log.jsonl

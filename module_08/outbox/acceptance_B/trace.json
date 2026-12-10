@@ -1,0 +1,11 @@
+{
+  "timestamp": "2026-12-10T16:53:35+00:00",
+  "task": "Подготовь сменный лист по сроку устранения критичных неисправностей насосов. Заявку не заводи.",
+  "steps": 1,
+  "tool_calls": [],
+  "sources": [],
+  "confirmation_requested": false,
+  "confirmation_granted": null,
+  "tokens": 212,
+  "stop_reason": "answer"
+}
